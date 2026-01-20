@@ -1,0 +1,24 @@
+<Solution>
+  <Folder Name="/src/">
+    <File Path="docker-compose.yml" />
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/src/Application/">
+    <Project Path="OrderManagement.Application/OrderManagement.Application.csproj" Id="3d862a78-80d0-4c4c-b803-83dc215087f1" />
+  </Folder>
+  <Folder Name="/src/Domain/">
+    <Project Path="OrderManagement.Domain/OrderManagement.Domain.csproj" Id="42281bdc-5b6b-4a13-8679-63c71010267a" />
+  </Folder>
+  <Folder Name="/src/Infrastructure/">
+    <Project Path="OrderManagement.Common/OrderManagement.Common.csproj" Id="30421c8a-de3e-444c-8288-bdfd7443ce53" />
+    <Project Path="OrderManagement.Infrastructure/OrderManagement.Infrastructure.csproj" Id="03f2fbb7-d0f4-44ae-b4e4-a95811d3c90c" />
+    <Project Path="OrderManagement.Persistence/OrderManagement.Persistence.csproj" Id="a2735c76-56ee-4a72-abad-0bf653e60ad1" />
+    <Project Path="OrderManagement.Worker/OrderManagement.Worker.csproj" Id="0327acce-35b9-4c62-a210-6a8e77089fb7" />
+  </Folder>
+  <Folder Name="/src/Presentation/">
+    <Project Path="OrderManagement.WebAPI/OrderManagement.WebAPI.csproj" Id="b51b71f8-c7f1-4888-b004-5fc7597d439c" />
+  </Folder>
+  <Folder Name="/src/Test/">
+    <Project Path="OrderManagement.Tests/OrderManagement.Tests.csproj" />
+  </Folder>
+</Solution>
